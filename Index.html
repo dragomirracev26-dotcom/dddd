@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Split Screen Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Speedometers -->
+    <div id="hud">
+        <div id="speed1" class="speedometer">Player 1: 0 km/h</div>
+        <div id="speed2" class="speedometer">Player 2: 0 km/h</div>
+    </div>
+
+    <!-- Game Canvas -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Three.js + GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.159.0/examples/js/loaders/GLTFLoader.js"></script>
+
+    <!-- AudioJS (за звуци) -->
+    <script src="https://cdn.jsdelivr.net/npm/howler/dist/howler.min.js"></script>
+
+    <!-- Твоят код -->
+    <script src="game.js"></script>
+</body>
+</html>
